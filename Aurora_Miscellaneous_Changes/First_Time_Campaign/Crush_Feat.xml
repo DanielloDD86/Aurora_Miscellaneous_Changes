@@ -3,7 +3,7 @@
 	<info>
 		<name>Crush Feat</name>
 		<description>Like a dragon, you can hurl your body onto opponents to deal tremendous damage.</description>
-		<update version="1.0.4">
+		<update version="1.0.5">
 			<file name="Crush_Feat.xml" url="https://raw.githubusercontent.com/DanielloDD86/Aurora_Miscellaneous_Changes/master/Aurora_Miscellaneous_Changes/First_Time_Campaign/Crush_Feat.xml" />
 		</update>
 	</info>
@@ -12,7 +12,7 @@
 		<description>
 			<p>Thanks to your ridiculous size you can crush your enemies into pulp</p>
 			<p>When an enemy is 2 sizes, or more, smaller than you, you can crush them as an attack</p>
-            <p>You deal a base of 2d8 + {{strength:modifier}} bludgeoning damage, with an extra 1d8 bludgeoning damage for every size above 2</p>
+            <p>You deal a base of 2d8 + your strength modifier bludgeoning damage, with an extra 1d8 bludgeoning damage for every size above 2</p>
             <p>This attack is considered a normal unarmed strike</p>		
 		</description>
 		<sheet>
