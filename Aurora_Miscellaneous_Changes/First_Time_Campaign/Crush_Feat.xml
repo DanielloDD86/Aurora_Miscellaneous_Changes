@@ -3,7 +3,7 @@
 	<info>
 		<name>Crush Feat</name>
 		<description>Like a dragon, you can hurl your body onto opponents to deal tremendous damage.</description>
-		<update version="1.0.2">
+		<update version="1.0.3">
 			<file name="Crush_Feat.xml" url="https://raw.githubusercontent.com/DanielloDD86/Aurora_Miscellaneous_Changes/master/Aurora_Miscellaneous_Changes/First_Time_Campaign/Crush_Feat.xml" />
 		</update>
 	</info>
